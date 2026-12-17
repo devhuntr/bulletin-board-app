@@ -1,0 +1,10 @@
+ami                  = "ami-0e252be8f4dfa2c0d"
+cluster_name         = "hunter-week11-ecs"
+container_image      = "huntertanderson/bulletin-board-app:bb-771b407"
+container_port       = 8080
+instance_name_prefix = "hunter-week11-node"
+instance_type        = "t2.micro"
+lab_role             = "arn:aws:iam::778253938779:role/LabRole"
+region               = "us-west-2"
+vpc_cidr             = "10.0.0.0/16"
+vpc_prefix           = "hunter-week11-vpc"

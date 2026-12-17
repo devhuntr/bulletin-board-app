@@ -3,3 +3,9 @@ node_modules
 node_modules/
 coverage/
 .env
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
